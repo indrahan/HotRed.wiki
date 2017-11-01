@@ -5,7 +5,7 @@ You need:
 > dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 
 and add in [projectname].csproj in DotNetCliToolReference
-Microsoft.EntityFrameworkCore.Tools.DotNet" Version=“2.0.0”
+> Microsoft.EntityFrameworkCore.Tools.DotNet" Version=“2.0.0”
 
 
 after that you can use:
