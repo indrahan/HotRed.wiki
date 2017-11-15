@@ -12,4 +12,5 @@ and add in [projectname].csproj in DotNetCliToolReference
 after that you can use:
 
 > dotnet ef migrations add InitialCreate<db_name>
+
 > dotnet ef database update
