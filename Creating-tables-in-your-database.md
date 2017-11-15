@@ -1,7 +1,8 @@
 If you created a database using a model you can use these commands to add the tables to your database. 
 
-You need:
+You may need to add:
 > dotnet add package Microsoft.EntityFrameworkCore.Design
+
 > dotnet add package Npgsql.EntityFrameworkCore.PostgreSQL
 
 and add in [projectname].csproj in DotNetCliToolReference
