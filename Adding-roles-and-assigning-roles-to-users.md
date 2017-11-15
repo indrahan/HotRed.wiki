@@ -2,7 +2,7 @@ This is the way to manually add roles & assign roles to users using PostgreSQL (
 
 We will implement this feature on the website, but for now you can use these commands for testing purposes
 ***
-**First create a user following the steps on the website after that find your user_id in the AspNetUsers table 
+**First create a user following the steps on the website after that find your user_id in the AspNetUsers table**
 
 > INSERT INTO public."AspNetRoles" VALUES ('role_id', 'role_name', 'role_name', 'role_name');
 
